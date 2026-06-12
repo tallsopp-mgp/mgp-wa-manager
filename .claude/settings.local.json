@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/tallsopp -name \"*.html\" -o -name \"*.js\" -o -name \"*.ts\" -o -name \"*.json\" 2>/dev/null | grep -i \"wa\\\\|mgp\\\\|manager\\\\|quote\\\\|tba\" | head -30)",
+      "Bash(npm create *)",
+      "Bash(cp -r /Users/tallsopp/mgp-tba-manager/package.json /Users/tallsopp/mgp-wa-manager/)",
+      "Bash(cp -r /Users/tallsopp/mgp-tba-manager/package-lock.json /Users/tallsopp/mgp-wa-manager/)",
+      "Bash(cp -r /Users/tallsopp/mgp-tba-manager/vite.config.js /Users/tallsopp/mgp-wa-manager/)",
+      "Bash(cp -r /Users/tallsopp/mgp-tba-manager/index.html /Users/tallsopp/mgp-wa-manager/)",
+      "Bash(cp -r /Users/tallsopp/mgp-tba-manager/src/main.jsx /Users/tallsopp/mgp-wa-manager/src/)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(curl -s http://localhost:5174)",
+      "Bash(node /Users/tallsopp/mgp-wa-manager/node_modules/vite/bin/vite.js --version)",
+      "Bash(node /Users/tallsopp/mgp-wa-manager/node_modules/vite/bin/vite.js --port 5174)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(kill 29758)",
+      "Bash(pkill -f \"vite.*5174\")",
+      "Bash(python3 -c ' *)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Initial commit — MGP WA Manager v1 *)"
+    ]
+  }
+}
